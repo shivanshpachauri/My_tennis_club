@@ -10,7 +10,7 @@
 <body>
     <h1>login template</h1>
     <a href="{% url 'myfirst' %}">home</a>
-    <form method="post" autocomplete="on">
+    <form method="post" autocomplete="on" class="bg-primary border border-2 border-black text-white">
         {% csrf_token %}
         <label for="email">email</label>
         <input type="email" name="email" autcomplete="email" id="email"/>

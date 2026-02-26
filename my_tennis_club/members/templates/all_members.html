@@ -10,6 +10,7 @@
 <body>
     <h1><a href="{% url 'members'%}">Members</a></h1>
     <a style="color: hsl(240, 62%, 79%);" href="{% url 'myfirst' %}">link to the Home page</a>
+
     <ul >
         {% for x in mymembers %}
             <li ><a href="details/{{x.id}}/">{{x.firstname}} </a></li>
