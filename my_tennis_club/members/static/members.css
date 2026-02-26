@@ -21,8 +21,8 @@ body{
 }
 ul{
     display: grid;
+    grid-template-columns: repeat(9,1fr);
     gap: 0em;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
 }
 li{
     width: 4em;
