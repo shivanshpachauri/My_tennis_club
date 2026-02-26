@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            text-transform: capitalize;
+            height: 100dvh;
+            width: 100dvw;
+            border: 1px solid black;
+            display: flex;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            padding: 10em;
+            background-color: hsl(195, 88%, 47%);
+            color: rgb(250, 250, 250);
+        }
+        form{
+            background:linear-gradient(45deg,black,transparent);
+            border: none;
+            margin:2em;
+            padding: 2em;
+            border: 1px solid black;
+            display: grid;
+            place-items: center;
+            gap: 1em;
+            border-radius: 1em/1em;
+        }
+        
+        button{
+            cursor: pointer;
+            border:none;
+            border-radius:1em/1em;
+            background-color: #b5bff6;
+            padding: 1em;
+            margin: 1em;
+        }
+        button:hover{
+            background-color: blue;
+            color:white;
+        }
+        input{
+            padding: 0.5em;
+            border-radius: 1em/1em;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <a href="{% url 'myfirst' %}"> Link to the home page</a>
+    <form autocomplete="on" method="post">
+        {% csrf_token %}
+        <label for="firstname" >first name</label>
+        <input type="text"name='firstname' id="FirstName" placeholder="Firstname"/>
+        <label for="lastname" >last name</label>
+        <input type="text"id='lastname'name='lastname' placeholder="LastName"/>
+        <label for="phone" >phone</label>
+        <input type="tel" autocomplete="on" id='phone'name='phone' placeholder="+91">
+        <label for="join date">join date</label>
+        <input type="date" name='joindate'id="join date" />
+        <button type="submit" id="submit"name='submit'>Submit</button>
+    </form>
+</body>
+</html>

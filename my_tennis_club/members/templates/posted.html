@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color:hsl(195, 72%, 73%);
+            height: 100dvh;
+            width: 100dvw;
+            display: grid;
+            place-items: center;
+        }
+        ul{
+            margin:1em;
+            padding:1em;
+            display: flex;
+            flex-direction: column;
+            gap: 2em;
+            list-style-type: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Form posted successfully</h1>
+    <ul >
+        <li><strong>id : </strong>{{mymember.id}}</li>
+        <li><strong>Name: </strong>{{mymember.firstname}} {{mymember.lastname}}</li>
+        <li><strong>phone  </strong>{{mymember.phone}}</li>
+        <li><strong>join date:  </strong>{{mymember.joined_date}}</li>
+        <h3>Details submitted successfully</h3>
+    </ul>
+    <a href="{% url 'members' %}"> redirect to members page</a>
+</body>
+</html>

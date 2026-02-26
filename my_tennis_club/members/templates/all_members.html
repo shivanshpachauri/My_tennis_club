@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'members.css' %}">
+</head>
+<body>
+    <h1><a href="{% url 'members'%}">Members</a></h1>
+    <a style="color: hsl(240, 62%, 79%);" href="{% url 'myfirst' %}">link to the Home page</a>
+    <ul style="display: grid;grid-template-columns: 1fr 1fr 1fr 1fr; gap:1em">
+        {% for x in mymembers %}
+            <li ><a href="details/{{x.id}}/">{{x.firstname}}  {{x.lastname}}</a></li>
+            
+        {% endfor %}
+    </ul>
+</body>
+</html>

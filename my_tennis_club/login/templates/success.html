@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+       body{
+        background-color: hsl(240, 62%, 32%);
+        color: rgb(211, 213, 232);
+        height: 100dvh;
+        width: 100dvw;
+        display: flex;
+        line-height: 3;
+        font-family: sans-serif;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-transform: capitalize;
+       } 
+    </style>
+</head>
+<body>
+    <h1>Success</h1>
+    <ul>
+        <li><strong>Name : </strong>{{signupdetails.name}}</li>
+        <li><strong>Email : </strong>{{signupdetails.email}}</li>
+        <li><strong>Phone : </strong>{{signupdetails.phone}}</li>
+        <li><strong>DateOfBirth : </strong>{{signupdetails.dateofbirth}}</li>
+    </ul>
+    <h3><a href="{% url 'myfirst' %}">redirect to home </a>
+    </h3>
+</body>
+</html>

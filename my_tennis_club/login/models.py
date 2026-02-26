@@ -1,0 +1,9 @@
+from django.db import models
+
+# Create your models here.
+class Signup(models.Model):
+    name=models.CharField(max_length=255)
+    email=models.CharField(max_length=255)
+    password=models.CharField(max_length=255)
+    phone=models.IntegerField(null=True)
+    dateofbirth=models.CharField(max_length=255)

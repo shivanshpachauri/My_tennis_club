@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <style>
+        *{
+            margin:0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            flex-direction: column;
+            gap: 2em;
+            place-items: center;
+            height: 100dvw;
+            width: 100dvw;
+            text-transform: capitalize;
+            background-color: hsl(240, 68%, 69%);
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            border: 1px solid black;
+            margin: 0em;
+            padding: 3em;
+            border-radius: 2em;
+            gap:1em
+        }
+        input {
+            margin:0.1em;
+            padding: 0.5em;
+            border-radius: 1em/1em;
+            border:none
+        }
+        button{
+            padding:0.2em;
+            margin:0.1em;
+            background:hsl(240, 74%, 58%);
+            color:hsl(240, 22%, 91%);
+            border:none;
+            border-radius: 1em/1em;
+        }
+        button:hover{
+            background:hsl(240, 1%, 17%);
+            color:hsl(240,74%,58%);
+            border-radius:1em/1em;
+        }
+    </style>
+</head>
+<body>
+    <h1>signup</h1>
+    <form method="post" autocomplete="on">
+        {% csrf_token %}
+        <label for="name">name</label>
+        <input placeholder="Name" type="text"name='name' id="name" autocomplete="name" />
+        <label for="email">email</label>
+        <input placeholder="Email" type="email"name='email'id="email" autocomplete="email"/>
+        <label for="password">password</label>
+        <input placeholder="Password" type="password"name='password'id="password" />
+        <label for="phone">phone</label>
+        <input placeholder="+91" type="tel"name='phone'id="phone" autocomplete="tel-local-prefix"/>
+        <label for="dob">Dateofbirth</label>
+        <input  type="date"name='dateofbirth'id="dob" autocomplete="bday"/>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

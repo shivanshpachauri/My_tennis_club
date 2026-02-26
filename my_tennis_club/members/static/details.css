@@ -1,0 +1,19 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    line-height:3;
+    height:100dvh;
+    width:100dvw;
+    display: flex;
+    flex-direction: column;
+    border:1px solid black;
+    font-family:sans-serif;
+    width:100dvw;
+    margin:6px;
+    padding:14px;
+    text-transform: capitalize;
+    background-color:hsl(204,67%,50%);
+}
